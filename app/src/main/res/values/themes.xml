@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.MARINI" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/marini_white</item>
+    </style>
+</resources>
